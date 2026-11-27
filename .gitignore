@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+
+# 원본 사진(장당 최대 127MB). GitHub 파일 한도(100MB)를 넘어 저장소에 올리지 않습니다.
+# 사이트는 public/images 의 웹용 사본을 사용합니다.
+asset/
+
+.netlify
